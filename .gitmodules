@@ -1,0 +1,3 @@
+[submodule "neovim-dotfiles"]
+	path = neovim-dotfiles
+	url = https://github.com/lzajka/neovim-dotfiles
